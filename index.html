@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happiestttttt Birthdayy Babyyy ❤️</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+    body {
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+      color: #2d2d2d;
+      overflow-x: hidden;
+    }
+    section {
+      min-height: 100vh;
+      padding: 60px 10%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+    h1, h2 {
+      color: #b8004c;
+      margin-bottom: 20px;
+    }
+    p {
+      font-size: 1.1rem;
+      line-height: 1.9;
+      margin-bottom: 20px;
+      max-width: 900px;
+    }
+    .btn {
+      padding: 15px 30px;
+      background: #b8004c;
+      color: white;
+      border: none;
+      border-radius: 30px;
+      cursor: pointer;
+      font-size: 1rem;
+      margin-top: 20px;
+      transition: 0.3s;
+    }
+    .btn:hover { background: #8f003b; }
+    .hidden { display: none; }
+    .heart {
+      position: fixed;
+      color: red;
+      font-size: 20px;
+      animation: float 5s linear infinite;
+    }
+
+    /* SWIPEABLE PHOTO MEMORIES */
+    .slider {
+      width: 100%;
+      max-width: 360px;
+      overflow: hidden;
+      border-radius: 20px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+      margin: 20px 0;
+    }
+    .slides {
+      display: flex;
+      transition: transform 0.4s ease;
+    }
+    .slides img {
+      width: 100%;
+      flex-shrink: 0;
+      border-radius: 20px;
+    }
+    @keyframes float {
+      0% { transform: translateY(0); opacity: 1; }
+      100% { transform: translateY(-800px); opacity: 0; }
+    }
+  
+    /* ULTRA CUTE MOBILE LAYOUT */
+    @media (max-width: 600px) {
+      section {
+        padding: 40px 20px;
+        min-height: 100svh;
+      }
+      h1 {
+        font-size: 1.8rem;
+        line-height: 1.4;
+      }
+      h2 {
+        font-size: 1.5rem;
+      }
+      p {
+        font-size: 1rem;
+        line-height: 1.8;
+      }
+      .btn {
+        width: 100%;
+        max-width: 320px;
+        font-size: 1rem;
+        padding: 14px 20px;
+      }
+      body::before {
+        content: '💗';
+        position: fixed;
+        top: 10px;
+        right: 15px;
+        font-size: 1.8rem;
+        animation: pulse 2s infinite;
+      }
+    }
+
+    @keyframes pulse {
+      0% { transform: scale(1); opacity: 0.8; }
+      50% { transform: scale(1.2); opacity: 1; }
+      100% { transform: scale(1); opacity: 0.8; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- BACKGROUND MUSIC -->
+<audio id="bgMusic" loop preload="auto" volume="1.0">
+  <source src="love-song.mp3" type="audio/mpeg">
+</audio>
+
+<!-- MUSIC CONTROL BUTTON -->
+<button id="musicBtn" class="btn" style="position:fixed;bottom:20px;right:20px;z-index:999;">🔊 Play Music</button>
+
+<section id="home">
+  <h1>🎉 Happiestttt Birthday Babyyy meraa bachaaaa meri nanhii sii jaan 🎂</h1>
+  <p>
+    Today is not just your birthday, it is a celebration of the most beautiful soul that ever walked into my life. Aur ye website ek chotu sa attempt hai to showw my feelings, my love, my memories, and my dreams for us into something you can visit anytime you miss me aurr hameshaa dekh ke happy happy ho jaoo. Even though miles separate us, my heart celebrates right next to andd feel my presence merii jaann I'm alwayss with your today, yesterdayy andd forever in everyy single birthdayy and I'llalwaysss be there in your small momentss may be in your ups butt alwaysss in your downss. 
+  </p>
+  <p>
+    From the moment you came into my life, everything felt warmer, brighter, and evryy singlee dayy felt likee I'm alwaysss lovedd byy thee bestesstt personn andd babyy you onlyyy make my life more meaningful. You turned ordinary days into memories and simple moments into treasures. On this special day, I want you to feel how deeply youree lovedd byy mee andd will alwaysss bee loveddd.
+  </p>
+  <button class="btn" onclick="showSection('story')">Click for your first surprise 💖</button>
+</section>
+
+<section id="milestones" class="hidden">
+  <h2>⏳ Our Special Moments Timeline ⏳</h2>
+  <p>
+    <strong>10th May 2025 · 9:35 PM</strong><br>
+    Ye wo pal thaa jab hamm pehli baar baat kiye the babyyy. Shayad uss waqt hume idea bhi nahi thaa ki ye ek choti si conversation meri poori duniya badal degi. Uss raat ke baad se, time ka matlab badal gaya. Har ghadi sirf tumse baat karne ka intezaar ban gayi.
+  </p>
+  <p>
+    <strong>1st June · 12:40 AM</strong><br>
+    Aur phir aaya wo pal, jo meri zindagi ka sabse keemti moment ban gaya. Jab tumne "YES" kaha. Us raat sirf tumne haan nahi boli, tumne meri saari umeedein, sapne aur future ko apna bana liya. Us time se meri duniya ka center sirf tum ho, Babyyy.
+  </p>
+  <button class="btn" onclick="showSection('story')">Continue Our Story 💞</button>
+</section>
+
+<section id="story" class="hidden">
+  <h2>🌸 Our Story 🌸</h2>
+  <p>
+    Our story is thee bestestesttttt oneee naa babyy. It didn’t start with perfection ha thodaa thodaa ajeeb hounga shyd tb maii thodaa nasamjj yee wo, but it started with honesty, curiosity, and a strange comfort that felt like home andd it neverr felt like ki I'm talking to a strangerr in the veryy 1st moment i felt likee ki thiss is thee oneee thee perfectesttttttt oneeeee . Slowly, conversations turned into care, care turned into attachment, and attachment turned into love so deep that distance couldn’t weaken it andd it couldd neverrr andd nothingg cann ever weakenn our bondd nott evenn uss baharr ka to koi kyaa hi kar sakta haii.
+  </p>
+  <p>
+    Every late night talk, every good morning text, every silly fight and sweet apology made us stronger. I realized that love isn’t about being together every second, but about choosing each other every day, even when it’s hard anddd choosing eachh otherr in everyy arguementt evenn if we aree angryy or fightingg its alwaysss me and youu vs the problemm it will neverr be me vs youu.
+  </p>
+  <button class="btn" onclick="showSection('letter')">Open my letter to you 💌</button>
+</section>
+
+<section id="letter" class="hidden">
+  <h2>💌 A Letter From My Heart 💌</h2>
+  <p>
+    My lovee (my Babyyy), if I could gift you the world today, I would. But since I can’t wrap all the starss and hand them to you, I’m giving you myy wordss, my promises(jokii nibhaungaa maiii chahee jo hoo), and my heart. You are my safe place, my biggest smile, my worlddd, my princesss, my everythingg, myy homeee, merii nanhii sii jaann, merii cutuu babyyy and my strongest motivation mai abhii yahaa takk pahuchaa huu wo bass aapkee honee se hi ho paaya haii.
+  </p>
+  <p>
+    I promiseee to stand by you in your happiness hamesha iskaa to ptaa nii but alwaysss in your storms. I promise to listen, to learn, to grow, and to lovee you a little more anddd givee youu moree comfortt every single day. No matter how far apart we are, my heart will always know where it belongs andd if anyy small thing happen it knowsss wheree to go wheree iss myy homrr.
+  </p>
+  <button class="btn" onclick="showSection('reasons')">Why I Loveee youuu 💕</button>
+</section>
+
+<section id="reasons" class="hidden">
+  <h2>✨ Reasons Why You Are Special ✨</h2>
+  <p>• Thee wayy you careee so deeeeply, even when you pretendd to be strong and never made me feel unloved chahe khud aap hurt ho.</p>
+  <p>• The way your smileee the wayy youu see mee andd justt seeingg youu can fix my worstestt dayss.</p>
+<p>• The way youu believee in mee, even when I'm loww andd thee wayy youu shut me up whenn I'm sayingg buri buri cheeze about myself aur doubt myself.</p>
+  <p>• The way you make distance feel smaller and love feel bigger.</p>
+  <p>
+    There are a triillion more reasonsss, and I could spend my entire lifetime discovering new ones. Loving youu is the easiest (haa kbhi kbhi hard hotaa butt maii huu naa harr hard timee me) and most beautiful thing I have ever done.
+  </p>
+  <button class="btn" onclick="showSection('memories')">Our Memories 📸</button>
+</section>
+
+<section id="counterSection" class="hidden">
+  <h2>⏰ Our Love Counter ⏰</h2>
+  <p id="counter" style="font-size:1.3rem; font-weight:500;"></p>
+  <p>
+    Har ek second jo chal raha hai, wo sirf waqt nahi hai Babyyy — wo hamare pyaar ka saboot hai. Har tick ke saath main tumhe aur zyada chaahne lagta hoon.
+  </p>
+  <button class="btn" onclick="showSection('future')">See Our Future 🌈</button>
+</section>
+
+<section id="memories" class="hidden">
+  <h2>📸 Our Photo Memories 📸</h2>
+  <p>Swipe left or right babyyy 💞 and feel the music playing just for us 🎶</p>
+  <h2>📸 Our Photo Memories 📸</h2>
+  <p>Swipe left or right babyyy 💞 har photo ek yaad hai.</p>
+
+  <div class="slider" id="slider">
+    <div class="slides" id="slides">
+      <img src="photo1.jpg" alt="Memory 1">
+      <img src="photo2.jpg" alt="Memory 2">
+      <img src="photo3.jpg" alt="Memory 3">
+      <img src="photo4.jpg" alt="Memory 4">
+      <img src="photo5.jpg" alt="Memory 5">
+      <img src="photo6.jpg" alt="Memory 6">
+      <img src="photo7.jpg" alt="Memory 7">
+      <img src="photo8.jpg" alt="Memory 8">
+      <img src="photo9.jpg" alt="Memory 9">
+      <img src="photo10.jpg" alt="Memory 10">
+      <img src="photo11.jpg" alt="Memory 11">
+      <img src="photo12.jpg" alt="Memory 12">
+      <img src="photo13.jpg" alt="Memory 13">
+      <img src="photo14.jpg" alt="Memory 14">
+    </div>
+  </div>
+
+  <p>
+    In photos me sirf chehre nahi hai Babyyy, inme wo hasi hai jo mujhe zinda rakhti hai, wo moments hai jo distance ko jhooth sabit kar dete hai.
+  </p>
+
+  <button class="btn" onclick="showSection('future')">Continue 💕</button>
+</section>
+
+<section id="future" class="hidden">
+  <h2>🌈 Dreams & Futuree planss🌈</h2>
+  <p>
+    I've dreamedd of a futuree jahaa pee hamm donoo mastt baithh ke apnii chatss dekh rhee hongee pyaar see rehh rhe hongeee haaa beechh beech me heavyy makeoutss bhii karr rhee hongeee(eh ehe eh).aurr donoo saath me timee spend kar rhee hongee haa kabhi kabhi thoda hard timee hogaa butt uss timee maii sabb solvee kar lungaa aurr ekdumm tezii se hug karke rakhungaa aur phirr mastt cuddle bhi karenge ant mastii bhii, and saathh saath me oure lovee will get olderr and strongerrr.
+  </p>
+  <p>
+    I see uss hameshaaa saathh me building a life full of understanding(jismee bachpanaa bhii bahutt karoo aap), support, and endless loveee. No matter how long it takes, I know every stepp is worth it if it leads to you andd I'll always be sittingg withh youu till the hardd timee pass andd be withh youu evenn after thatt and I'llheall everyy singlee past traumaas whichh youu hadd haa aap royee hongee shyddd pehlee birthdayss me buri cheezo ki wajahh see butt maii iss baarr saaraa pyaar dungaa maii sabb karungaa aapkee liyee I'll alwaysss bee moree than enoughh forr youu taaki aap kisi ko miss naa karooo.
+  </p>
+  <button class="btn" onclick="showSection('proposal')">Final Surprise 🎁</button>
+</section>
+
+<section id="proposal" class="hidden">
+  <h2>💍 My Question For You 💍</h2>
+  <p>
+    Babyyy, main nahi jaanta future kya layega, lekin itna zaroor jaanta hoon ki har future jo tumhare saath ho, wahi mera dream hai. Tum meri sabse khoobsurat kahani ho, aur main chahta hoon ki ye kahani kabhi khatam na ho.
+  </p>
+  <p>
+    Agar har janam ka option hota, main har baar tumhe hi choose karta. Aaj birthday pe sirf wish nahi, ek sawaal bhi hai.
+  </p>
+  <h2 style="margin-top:30px;">Will you always be mine, Babyyy? ❤️</h2>
+  <button class="btn" onclick="showSection('final')">Yes, forever 💖</button>
+</section>
+
+<section id="final" class="hidden">
+  <h2>🎂 Happiesttt Birthdayy Once Again myy Babyyy 🎂</h2>
+  <p>
+    Mayy this year bring youu happinesss youu deservee, healthh, successs whichh we'll achieve togetherr, and everythingg your heartt wantss everyy singlee wishh I'lltry to fulfill themm alllll. Never forget how muchh loveddd you are, today and always. I am alwayssss superr duperrr proudd of you merii jaann, andd I'msoo grateful for you  youu dontt evenn have ideaaa, and iloveeeeeeeeeyouuuuuuuuu sooooooooooooooooo sooooooooooooooooooo sooooooooooooooo muchhhhhhhhhhhhhh meriiii jaaannn.🥹❤️
+  </p>
+  <p>
+    Happiesttt Birthdaayyy, myy everythinggg. ❤️
+  </p>
+</section>
+
+<script>
+  // BACKGROUND MUSIC PLAY ON FIRST INTERACTION (mobile friendly)
+  const music = document.getElementById('bgMusic');
+  const musicBtn = document.getElementById('musicBtn');
+  let musicPlayed = false;
+
+  function playMusic() {
+    music.muted = false;
+    music.volume = 1.0;
+    music.play().then(() => {
+      musicPlayed = true;
+      musicBtn.innerText = '🎶 Music Playing';
+    }).catch(() => {
+      musicBtn.innerText = 'Tap again 🔊';
+    });
+  }
+
+  musicBtn.addEventListener('click', playMusic);
+
+  document.addEventListener('click', () => {
+    if (!musicPlayed) playMusic();
+  }, { once: true });
+
+
+  // LIVE COUNTER SINCE FIRST TALK
+  const startDate = new Date('2025-05-10T21:35:00');
+  function updateCounter() {
+    const now = new Date();
+    const diff = now - startDate;
+
+    const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+    const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+    const minutes = Math.floor((diff / (1000 * 60)) % 60);
+    const seconds = Math.floor((diff / 1000) % 60);
+
+    const counter = document.getElementById('counter');
+    if (counter) {
+      counter.innerHTML = `⏳ It has been <strong>${days}</strong> days, <strong>${hours}</strong> hours, <strong>${minutes}</strong> minutes & <strong>${seconds}</strong> seconds since we first talked, Babyyy ❤️`;
+    }
+  }
+  setInterval(updateCounter, 1000);
+  updateCounter();
+
+
+  function showSection(id) {
+    document.querySelectorAll('section').forEach(sec => sec.classList.add('hidden'));
+    document.getElementById(id).classList.remove('hidden');
+  }
+
+  function createHeart() {
+    const heart = document.createElement('div');
+    heart.className = 'heart';
+    heart.innerHTML = '❤️';
+    heart.style.left = Math.random() * window.innerWidth + 'px';
+    heart.style.top = window.innerHeight + 'px';
+    document.body.appendChild(heart);
+    setTimeout(() => heart.remove(), 5000);
+  }
+  setInterval(createHeart, 400);
+
+  // SWIPE LOGIC
+  const slides = document.getElementById('slides');
+  let index = 0;
+  let startX = 0;
+
+  slides.addEventListener('touchstart', e => {
+    startX = e.touches[0].clientX;
+  });
+
+  slides.addEventListener('touchend', e => {
+    const endX = e.changedTouches[0].clientX;
+    if (startX - endX > 50) index++;
+    if (endX - startX > 50) index--;
+
+    index = Math.max(0, Math.min(index, slides.children.length - 1));
+    slides.style.transform = `translateX(-${index * 100}%)`;
+  });
+</script>
+
+</body>
+</html>
